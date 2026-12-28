@@ -13,7 +13,7 @@ A zero-runtime-dependency, fully typed client for the ProRouter API: chat comple
 - Automatic retries (408/409/429/5xx and network errors) with exponential backoff, jitter, and `Retry-After`
 - Per-request timeouts via `AbortController`; combine with your own `AbortSignal`
 - Browser guard: refuses to run in the browser unless you opt in (keys must stay server-side)
-- Node 18+ (global `fetch`), edge runtimes, and Bun/Deno-compatible fetch
+- Node 20+ (global `fetch`), edge runtimes, and Bun/Deno-compatible fetch
 
 ## Installation
 

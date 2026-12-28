@@ -1,4 +1,4 @@
-﻿// Basic chat completion (Node 18+). Requires PROROUTER_API_KEY.
+﻿// Basic chat completion (Node 20+). Requires PROROUTER_API_KEY.
 // From an installed package use: import { ProRouter } from "prorouter";
 import { ProRouter } from "../../dist/index.js";
 
